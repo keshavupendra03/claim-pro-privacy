@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Pro — Privacy Policy</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  .muted { color: #666; font-size: 14px; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Claim Pro — Privacy Policy</h1>
+<p class="muted">Last updated: 2 December 2026</p>
+
+<p>Claim Pro is a Chrome extension that helps a motor-insurance claim surveyor complete appraisal records in the
+claims system they already use at work. This policy explains what data the extension handles and what it never does.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>The extension has <b>no server of its own</b> and <b>sends no data to the developer or to any third party</b>.</li>
+  <li>Everything it handles stays in your browser and on your computer, except the values you approve, which it
+    writes into the claims system you are working in.</li>
+  <li>There is no analytics, tracking, advertising or telemetry.</li>
+</ul>
+
+<h2>What the extension reads</h2>
+<ul>
+  <li><b>The claims system pages you open</b> while you are logged in yourself: the appraisal forms (for example the
+    questionnaire, vehicle condition, header and documents tabs), to show proposed values next to the current ones.</li>
+  <li><b>Documents uploaded to that claim</b>, from the document viewer that opens from the claims system: only the
+    claim form, driving licence, registration certificate and the declaration / dashboard photo. These can contain
+    personal information such as names, dates of birth, licence and registration numbers, addresses and photos.</li>
+</ul>
+
+<h2>How documents are read</h2>
+<p>The extension saves those document images into one folder in your Downloads and shows you a prompt. <b>You</b>
+upload the images and the prompt to the ChatGPT website yourself and paste ChatGPT's reply back into the extension.
+The extension does not connect to ChatGPT or any other AI service and does not send the images anywhere. What you
+upload to ChatGPT is covered by OpenAI's own terms and privacy policy. The saved images are deleted by the extension
+as soon as you paste the reply back, or before the next claim's images are saved.</p>
+
+<h2>What is stored, and for how long</h2>
+<ul>
+  <li><b>In your browser (chrome.storage.local), until you remove the extension:</b> your settings (text options and
+    the "allow writing" switch), your Excel checklist template, and the position of the on-page button.</li>
+  <li><b>In your browser for the current session only (chrome.storage.session), cleared when Chrome closes:</b> the
+    values read from the pasted reply for a claim, questionnaire answers used for the Excel checklist, and the
+    progress of a running "Full auto" so it can continue after a page reload.</li>
+  <li><b>Your Downloads folder:</b> the current claim's document images, deleted as described above.</li>
+  <li>Excel checklists you download are saved where you choose and are not kept by the extension.</li>
+</ul>
+
+<h2>Writing to the claims system</h2>
+<p>Values are written into the claims system only when you have switched writing on in the extension settings, and
+only the values you reviewed and approved in the extension's panel.</p>
+
+<h2>What the extension never does</h2>
+<ul>
+  <li>It never sees or stores your login password for the claims system — you log in yourself.</li>
+  <li>It never sends data to the developer or to any third party.</li>
+  <li>It never sells or transfers data, uses it for advertising, or uses it to determine creditworthiness or for lending.</li>
+  <li>It does not read your browsing history or any site other than the claims system and its document viewer.</li>
+</ul>
+
+<h2>Removing your data</h2>
+<p>Removing the extension from Chrome deletes everything it stores. Session data is also cleared whenever Chrome closes.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: open an issue at <a href="https://github.com/keshavupendra03/claim-pro-privacy/issues">github.com/keshavupendra03/claim-pro-privacy/issues</a>.</p>
+</body>
+</html>
